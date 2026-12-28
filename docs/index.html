@@ -13,7 +13,8 @@ h1,h2{font-family:"Sofia Sans Extra Condensed","Sofia Sans",sans-serif;font-weig
 h1{font-size:clamp(3.2rem,7.6vw,6rem)}h2{font-size:clamp(2.5rem,5.4vw,4.1rem)}h3{font-size:1.2rem;font-weight:800;line-height:1.25;margin:0}
 p{margin:0;max-width:60ch}
 section{padding:84px 0}
-.hero{background:var(--tag);padding:56px 0 72px}
+.hero{background:var(--tag);padding:56px 0 0;overflow:hidden}.hero .txt{padding-bottom:64px}
+.cat{display:block;width:100%;height:auto;align-self:end;mix-blend-mode:multiply;filter:brightness(1.07) contrast(1.08)}
 .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
 .hero .lead{font-size:1.3rem;line-height:1.42;margin-top:26px;max-width:33em}
 .go{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center;margin-top:32px}
@@ -39,21 +40,19 @@ dl{margin:34px 0 0}dt{font-weight:800;font-size:1.12rem;margin-top:22px}dd{margi
 .says{background:var(--ink);color:#f3f5f6}.says dl{display:grid;grid-template-columns:1fr 1fr;gap:34px 64px}.says dt{margin:0;font-size:1rem;font-weight:600;color:#aebbc2}
 .says dd{font:900 2.1rem/1.04 "Sofia Sans Extra Condensed",sans-serif;color:var(--tag);margin-top:6px;max-width:none}
 .says p{margin-top:36px;color:#c4ced3}
+.sub{background:var(--c3);padding:64px 0}.sub p{margin-top:14px}.sub .two{align-items:center}
 .note{font-size:1rem;color:var(--soft);margin-top:26px}
 footer{background:var(--tag);padding:64px 0}footer p{margin-top:16px}
 @media(max-width:900px){.cool{grid-template-columns:1fr 1fr}.hero .wrap,.two,.end .wrap{grid-template-columns:1fr;gap:38px}}
-@media(max-width:600px){body{font-size:18px}section{padding:60px 0}.hero{padding:36px 0 48px}.hour{padding-top:60px}.cool{grid-template-columns:1fr}.cool li{padding:22px 24px 26px}.says dl{grid-template-columns:1fr}
+@media(max-width:900px){.hero .txt{padding-bottom:0}.cat{max-width:520px;margin:0 auto}}
+@media(max-width:600px){body{font-size:18px}section{padding:60px 0}.hero{padding:36px 0 0}.hour{padding-top:60px}.cool{grid-template-columns:1fr}.cool li{padding:22px 24px 26px}.says dl{grid-template-columns:1fr}
 table,tbody,tr,td{display:block}thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}tr{border-top:2px solid var(--line);padding:14px 0}td{border:0;padding:0 0 3px}td:nth-child(2){display:none}}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "@sidremind_bot", "applicationCategory": "ProductivityApplication", "operatingSystem": "Telegram", "inLanguage": "ru", "description": "Напиши «завтра в 10 позвонить маме», и бот напомнит. Промолчишь — придёт ещё три раза, и добрее не станет. Проект из портфолио sideris.", "url": "https://sideris-hub.github.io/reminder-bot/", "author": {"@type": "Person", "name": "sideris", "url": "https://github.com/sideris-hub"}}</script></head><body>
-<header class="hero"><div class="wrap"><div><h1>Telegram-бот с&nbsp;напоминаниями и&nbsp;чёрным юмором</h1>
+<header class="hero"><div class="wrap"><div class="txt"><h1>Telegram-бот с&nbsp;напоминаниями и&nbsp;чёрным юмором</h1>
 <p class="lead">Пишешь ему «завтра в 12 записаться к стоматологу», и он напомнит. Промолчишь — придёт ещё три раза, и добрее не станет.</p>
 <div class="go"><a class="btn" href="https://t.me/sidremind_bot">Открыть бота</a><a href="#hour">Что будет, если молчать</a></div>
 <p class="warn">Осторожно: бот матерится.</p></div>
-<div class="chat" role="group" aria-label="Создание напоминания одной фразой"><div class="msg me"><div class="bubble">завтра в 12 записаться к стоматологу</div></div><div class="msg"><div class="bubble">📋 <b>Проверь напоминание:</b>
-
-📝 <b>Текст:</b> записаться к стоматологу
-🕐 <b>Время:</b> 29.12.2026 12:00 (вт)
-🔁 <b>Повтор:</b> Нет</div><div class="row"><span class="key">✅ Создать</span></div><div class="row"><span class="key">🕐 Время</span><span class="key">📝 Текст</span></div><div class="row"><span class="key">🔁 Повтор</span><span class="key">🏷 Категория</span></div></div><div class="msg"><div class="bubble">29.12.2026 12:00 (вт). место на кладбище планов на всякий случай забронировал.</div></div></div></div></header>
+<img class="cat" src="img/forgot.jpg" width="736" height="629" alt="Грустный котёнок перед толпой микрофонов признаётся: «забыла»"></div></header>
 <main>
 <section class="hour" id="hour"><div class="wrap"><h2>Час из жизни одного дела</h2><p class="in">Напоминание пришло в полдень. Человек увидел его и решил, что потом.</p></div>
 <ol class="cool"><li><time>12:00</time><span class="st">дело ещё тёплое</span><div class="chat" role="group" aria-label="Сообщение бота в 12:00"><div class="msg"><div class="bubble">🔔 пациент ещё дышит:
@@ -62,14 +61,19 @@ table,tbody,tr,td{display:block}thead{position:absolute;clip-path:inset(50%);wid
 
 реанимируй, пока тёплый.</div><div class="row"><span class="key">⏰ 10 мин</span><span class="key">⏰ 1 час</span><span class="key">⏰ 3 часа</span></div><div class="row"><span class="key">⌨️ Своё время</span><span class="key">✅ Сделано</span></div></div></div></li><li><time>12:10</time><span class="st">первая тревога</span><div class="chat" role="group" aria-label="Сообщение бота в 12:10"><div class="msg"><div class="bubble">проверка пульса.
 
-👉 записаться к стоматологу</div></div></div></li><li><time>12:30</time><span class="st">реанимация</span><div class="chat" role="group" aria-label="Сообщение бота в 12:30"><div class="msg"><div class="bubble">я уже полчаса стою над этим делом с дефибриллятором. РАЗРЯД.
+👉 записаться к стоматологу</div></div></div></li><li><time>12:30</time><span class="st">реанимация</span><div class="chat" role="group" aria-label="Сообщение бота в 12:30"><div class="msg"><div class="bubble">полчаса держу над этим делом дефибриллятор. РАЗРЯД.
 
 👉 записаться к стоматологу</div></div></div></li><li><time>13:00</time><span class="st">прощание</span><div class="chat" role="group" aria-label="Сообщение бота в 13:00"><div class="msg"><div class="bubble">прощание с задачей в узком кругу. ты, я и твоя совесть. совесть не пришла.
 
 👉 записаться к стоматологу</div></div></div></li></ol>
 <div class="end"><div class="wrap"><div><h2>Воскресить можно всегда</h2><p>После третьего пинка бот замолкает, но кнопки продолжают работать. Пропущенное лежит в истории: его можно отметить сделанным или отложить.</p></div>
 <div class="chat" role="group" aria-label="Дело сделано"><div class="msg me"><div class="bubble">✅ Сделано</div></div><div class="msg"><div class="bubble">отменяю венок. хорош.</div></div></div></div></div></section>
-<section><div class="wrap"><h2>Пиши как в жизни</h2><p style="margin-top:18px;color:var(--soft)">Время, день и повтор бот найдёт в сообщении сам. Перед сохранением покажет, что понял.</p>
+<section><div class="wrap"><div class="two"><div><h2>Пиши как в жизни</h2><p style="margin-top:18px;color:var(--soft)">Время, день и повтор бот найдёт в сообщении сам. Перед сохранением покажет, что понял, и даст поправить.</p></div>
+<div class="panel"><div class="chat" role="group" aria-label="Создание напоминания одной фразой"><div class="msg me"><div class="bubble">завтра в 12 записаться к стоматологу</div></div><div class="msg"><div class="bubble">📋 <b>Проверь напоминание:</b>
+
+📝 <b>Текст:</b> записаться к стоматологу
+🕐 <b>Время:</b> 29.12.2026 12:00 (вт)
+🔁 <b>Повтор:</b> Нет</div><div class="row"><span class="key">✅ Создать</span></div><div class="row"><span class="key">🕐 Время</span><span class="key">📝 Текст</span></div><div class="row"><span class="key">🔁 Повтор</span><span class="key">🏷 Категория</span></div></div><div class="msg"><div class="bubble">29.12.2026 12:00 (вт). место на кладбище планов на всякий случай забронировал.</div></div></div></div></div>
 <table><thead><tr><th>Ты пишешь</th><th>Напомнит</th><th>Когда</th><th>Повтор</th></tr></thead><tbody><tr><td>через полчаса выключить духовку</td><td>выключить духовку</td><td>через 30 минут</td><td>один раз</td></tr><tr><td>во вторник в 18:00 забрать посылку</td><td>забрать посылку</td><td>29.12.2026 18:00 (вт)</td><td>один раз</td></tr><tr><td>каждый день в 8 пить воду</td><td>пить воду</td><td>30.12.2026 08:00 (ср)</td><td>каждый день</td></tr><tr><td>по будням в 9:30 планёрка</td><td>планёрка</td><td>30.12.2026 09:30 (ср)</td><td>по дням: Пн, Вт, Ср, Чт, Пт</td></tr><tr><td>25 мая поздравить маму</td><td>поздравить маму</td><td>25.05.2027 09:00 (вт)</td><td>один раз</td></tr></tbody></table></div></section>
 <section class="says"><div class="wrap"><h2>Что он говорит, когда ты…</h2>
 <dl><div><dt>откладываешь на 10 минут</dt><dd>10 минут на аппарате ИВЛ. потом отключаем.</dd></div><div><dt>откладываешь на час</dt><dd>час. дело в коме, состояние стабильно хуёвое.</dd></div>
@@ -91,7 +95,9 @@ table,tbody,tr,td{display:block}thead{position:absolute;clip-path:inset(50%);wid
 
 🕐 <b>30.12.2026 11:00 (ср)</b> [Личное]
 оплатить интернет</div><div class="row"><span class="key">✏️ пить воду</span></div><div class="row"><span class="key">✏️ планёрка</span></div><div class="row"><span class="key">✏️ оплатить интернет</span></div><div class="row"><span class="key">✅ История</span></div><div class="row"><span class="key">🏷 Фильтр по категории</span></div><div class="row"><span class="key">🔍 Поиск</span><span class="key">📤 Экспорт</span></div><div class="row"><span class="key">◀️ Меню</span></div></div></div></div></div>
-<div class="wrap"><p class="note">Ответы на экранах настоящие, дела выдуманы. Перед каждым обновлением 420 автопроверок проходят путь человека в боте, а копия базы раз в сутки уходит с сервера в отдельное место.</p></div></section>
+<div class="wrap"><p class="note">Ответы на экранах настоящие, дела выдуманы. Перед каждым обновлением 443 автопроверки проходят путь человека в боте, а копия базы раз в сутки уходит с сервера в отдельное место.</p></div></section>
+<section class="sub"><div class="wrap two"><div><h2>Пять дел бесплатно</h2><p>Больше пяти активных напоминаний открывает подписка: с ней их может быть 50. Повторяющееся считается за одно.</p></div>
+<div><h3>Подписка — за донат автору</h3><p>Напиши в личку <a href="https://t.me/siderisSA">@siderisSA</a>, договоримся о донате, и я включу подписку вручную. Автоматической оплаты в боте нет, карту он не спросит.</p></div></div></section>
 </main>
 <footer><div class="wrap"><h2>Нужен бот с характером?</h2><p>Или без него. Расскажи, что бот должен делать, и обсудим.</p>
 <div class="go"><a class="btn" href="https://t.me/siderisSA">Написать @siderisSA</a><a href="https://sideris-hub.github.io/">Другие проекты</a></div></div></footer>
