@@ -1,6 +1,8 @@
 # ⏰ Telegram-бот с напоминаниями и чёрным юмором
 
-[Открыть бота](https://t.me/sidremind_bot) · [Страница проекта](https://sideris-hub.github.io/reminder-bot/) · Обращения по разработке: [@siderisSA](https://t.me/siderisSA)
+> **Разработчик:** Sofa Sideris · [GitHub](https://github.com/sideris-hub) · [Telegram: @siderisSA](https://t.me/siderisSA) · [Другие проекты](https://sideris-hub.github.io/)
+
+[Открыть бота](https://t.me/sidremind_bot) · [Страница проекта](https://sideris-hub.github.io/reminder-bot/)
 
 Пишешь ему «завтра в 12 записаться к стоматологу», и он напомнит. Промолчишь — придёт ещё три раза, и добрее не станет. Осторожно: бот матерится.
 
