@@ -14,16 +14,18 @@ h1{font-size:clamp(3.2rem,7.6vw,6rem)}h2{font-size:clamp(2.5rem,5.4vw,4.1rem)}h3
 p{margin:0;max-width:60ch}
 section{padding:84px 0}
 .hero{background:var(--tag);padding:56px 0 0;overflow:hidden}.hero .txt{padding-bottom:64px}
-.cat{display:block;width:100%;height:auto;align-self:end;mix-blend-mode:multiply;filter:brightness(1.07) contrast(1.08)}
+.hero .wrap{position:relative}.hero .txt{position:relative;z-index:1}
+.cat{position:absolute;right:max(-60px,min(0px,calc(580px - 50vw)));bottom:0;width:min(64vw,790px);height:auto;mix-blend-mode:multiply;filter:brightness(1.07) contrast(1.08);-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 95%,transparent)}
 .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
-.hero .lead{font-size:1.3rem;line-height:1.42;margin-top:26px;max-width:33em}
+.hero .lead{font-size:1.3rem;line-height:1.42;margin-top:26px;max-width:21.5em}
 .go{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center;margin-top:32px}
 .btn{background:var(--ink);color:#fff;font-weight:800;padding:14px 24px;border-radius:6px;text-decoration:none}.btn:hover{background:#000}
 .warn{margin-top:22px;font-size:1rem}
 .chat{font-size:16px;line-height:1.38;min-width:0}
 .msg{margin-bottom:10px}.msg:last-child{margin-bottom:0}.msg.me{margin-left:auto;width:fit-content;max-width:92%}
 .bubble{background:var(--card);border-radius:12px;padding:11px 14px;white-space:pre-line;overflow-wrap:break-word}.me .bubble{background:var(--ink);color:#fff}
-.row{display:flex;gap:4px;margin-top:4px}.key{flex:1;background:rgba(27,32,36,.72);color:#fff;border-radius:7px;padding:7px 4px;text-align:center;font-size:14px;font-weight:600;min-width:0}
+.e{height:1.25em;width:1.25em;vertical-align:-.28em;object-fit:contain}.e.m{height:1.7em;width:1.7em;vertical-align:-.45em}
+.row{display:flex;gap:4px;margin-top:4px}.key{flex:1;background:#262d32;color:#fff;border-radius:7px;padding:7px 4px;text-align:center;font-size:14px;font-weight:600;min-width:0}
 .hour{padding:84px 0 0}.hour p.in{margin-top:18px;color:var(--soft)}
 .cool{display:grid;grid-template-columns:repeat(4,1fr);margin:44px 0 0;list-style:none;padding:0}
 .cool li{padding:26px 18px 34px;min-width:0}
@@ -44,7 +46,7 @@ dl{margin:34px 0 0}dt{font-weight:800;font-size:1.12rem;margin-top:22px}dd{margi
 .note{font-size:1rem;color:var(--soft);margin-top:26px}
 footer{background:var(--tag);padding:64px 0}footer p{margin-top:16px}
 @media(max-width:900px){.cool{grid-template-columns:1fr 1fr}.hero .wrap,.two,.end .wrap{grid-template-columns:1fr;gap:38px}}
-@media(max-width:900px){.hero .txt{padding-bottom:0}.cat{max-width:520px;margin:0 auto}}
+@media(max-width:900px){.hero .lead{max-width:33em}.hero .txt{padding-bottom:0}.cat{position:static;display:block;width:min(118%,680px);max-width:none;margin:-40px 0 0 50%;transform:translateX(-50%)}}
 @media(max-width:600px){body{font-size:18px}section{padding:60px 0}.hero{padding:36px 0 0}.hour{padding-top:60px}.cool{grid-template-columns:1fr}.cool li{padding:22px 24px 26px}.says dl{grid-template-columns:1fr}
 table,tbody,tr,td{display:block}thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}tr{border-top:2px solid var(--line);padding:14px 0}td{border:0;padding:0 0 3px}td:nth-child(2){display:none}}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "@sidremind_bot", "applicationCategory": "ProductivityApplication", "operatingSystem": "Telegram", "inLanguage": "ru", "description": "Напиши «завтра в 10 позвонить маме», и бот напомнит. Промолчишь — придёт ещё три раза, и добрее не станет. Проект из портфолио sideris.", "url": "https://sideris-hub.github.io/reminder-bot/", "author": {"@type": "Person", "name": "sideris", "url": "https://github.com/sideris-hub"}}</script></head><body>
@@ -55,25 +57,25 @@ table,tbody,tr,td{display:block}thead{position:absolute;clip-path:inset(50%);wid
 <img class="cat" src="img/forgot.jpg" width="736" height="629" alt="Грустный котёнок перед толпой микрофонов признаётся: «забыла»"></div></header>
 <main>
 <section class="hour" id="hour"><div class="wrap"><h2>Час из жизни одного дела</h2><p class="in">Напоминание пришло в полдень. Человек увидел его и решил, что потом.</p></div>
-<ol class="cool"><li><time>12:00</time><span class="st">дело ещё тёплое</span><div class="chat" role="group" aria-label="Сообщение бота в 12:00"><div class="msg"><div class="bubble">🔔 пациент ещё дышит:
+<ol class="cool"><li><time>12:00</time><span class="st">дело ещё тёплое</span><div class="chat" role="group" aria-label="Сообщение бота в 12:00"><div class="msg"><div class="bubble"><img class="e m" src="img/e/C38.webp" alt=""> пациент ещё дышит:
 
 записаться к стоматологу
 
-реанимируй, пока тёплый.</div><div class="row"><span class="key">⏰ 10 мин</span><span class="key">⏰ 1 час</span><span class="key">⏰ 3 часа</span></div><div class="row"><span class="key">⌨️ Своё время</span><span class="key">✅ Сделано</span></div></div></div></li><li><time>12:10</time><span class="st">первая тревога</span><div class="chat" role="group" aria-label="Сообщение бота в 12:10"><div class="msg"><div class="bubble">проверка пульса.
+реанимируй, пока тёплый.</div><div class="row"><span class="key"><img class="e" src="img/e/A114.webp" alt=""> 10 мин</span><span class="key"><img class="e" src="img/e/A114.webp" alt=""> 1 час</span><span class="key"><img class="e" src="img/e/A114.webp" alt=""> 3 часа</span></div><div class="row"><span class="key"><img class="e" src="img/e/A50.webp" alt=""> Своё время</span><span class="key"><img class="e" src="img/e/A119.webp" alt=""> Сделано</span></div></div></div></li><li><time>12:10</time><span class="st">первая тревога</span><div class="chat" role="group" aria-label="Сообщение бота в 12:10"><div class="msg"><div class="bubble">проверка пульса. <img class="e m" src="img/e/C84.webp" alt="">
 
-👉 записаться к стоматологу</div></div></div></li><li><time>12:30</time><span class="st">реанимация</span><div class="chat" role="group" aria-label="Сообщение бота в 12:30"><div class="msg"><div class="bubble">полчаса держу над этим делом дефибриллятор. РАЗРЯД.
+<img class="e" src="img/e/K22.webp" alt=""> записаться к стоматологу</div></div></div></li><li><time>12:30</time><span class="st">реанимация</span><div class="chat" role="group" aria-label="Сообщение бота в 12:30"><div class="msg"><div class="bubble">полчаса держу над этим делом дефибриллятор. РАЗРЯД. <img class="e m" src="img/e/K14.webp" alt="">
 
-👉 записаться к стоматологу</div></div></div></li><li><time>13:00</time><span class="st">прощание</span><div class="chat" role="group" aria-label="Сообщение бота в 13:00"><div class="msg"><div class="bubble">прощание с задачей в узком кругу. ты, я и твоя совесть. совесть не пришла.
+<img class="e" src="img/e/K22.webp" alt=""> записаться к стоматологу</div></div></div></li><li><time>13:00</time><span class="st">прощание</span><div class="chat" role="group" aria-label="Сообщение бота в 13:00"><div class="msg"><div class="bubble">прощание с задачей в узком кругу. ты, я и твоя совесть. совесть не пришла. <img class="e m" src="img/e/K74.webp" alt="">
 
-👉 записаться к стоматологу</div></div></div></li></ol>
+<img class="e" src="img/e/K22.webp" alt=""> записаться к стоматологу</div></div></div></li></ol>
 <div class="end"><div class="wrap"><div><h2>Воскресить можно всегда</h2><p>После третьего пинка бот замолкает, но кнопки продолжают работать. Пропущенное лежит в истории: его можно отметить сделанным или отложить.</p></div>
-<div class="chat" role="group" aria-label="Дело сделано"><div class="msg me"><div class="bubble">✅ Сделано</div></div><div class="msg"><div class="bubble">отменяю венок. хорош.</div></div></div></div></div></section>
+<div class="chat" role="group" aria-label="Дело сделано"><div class="msg me"><div class="bubble"><img class="e" src="img/e/A119.webp" alt=""> Сделано</div></div><div class="msg"><div class="bubble">отменяю венок. хорош. <img class="e m" src="img/e/C69.webp" alt=""></div></div></div></div></div></section>
 <section><div class="wrap"><div class="two"><div><h2>Пиши как в жизни</h2><p style="margin-top:18px;color:var(--soft)">Время, день и повтор бот найдёт в сообщении сам. Перед сохранением покажет, что понял, и даст поправить.</p></div>
-<div class="panel"><div class="chat" role="group" aria-label="Создание напоминания одной фразой"><div class="msg me"><div class="bubble">завтра в 12 записаться к стоматологу</div></div><div class="msg"><div class="bubble">📋 <b>Проверь напоминание:</b>
+<div class="panel"><div class="chat" role="group" aria-label="Создание напоминания одной фразой"><div class="msg me"><div class="bubble">завтра в 12 записаться к стоматологу</div></div><div class="msg"><div class="bubble"><img class="e" src="img/e/A174.webp" alt=""> <b>Проверь напоминание:</b>
 
-📝 <b>Текст:</b> записаться к стоматологу
-🕐 <b>Время:</b> 29.12.2026 12:00 (вт)
-🔁 <b>Повтор:</b> Нет</div><div class="row"><span class="key">✅ Создать</span></div><div class="row"><span class="key">🕐 Время</span><span class="key">📝 Текст</span></div><div class="row"><span class="key">🔁 Повтор</span><span class="key">🏷 Категория</span></div></div><div class="msg"><div class="bubble">29.12.2026 12:00 (вт). место на кладбище планов на всякий случай забронировал.</div></div></div></div></div>
+<img class="e" src="img/e/A186.webp" alt=""> <b>Текст:</b> записаться к стоматологу
+<img class="e" src="img/e/A113.webp" alt=""> <b>Время:</b> 29.12.2026 12:00 (вт)
+<img class="e" src="img/e/A32.webp" alt=""> <b>Повтор:</b> Нет</div><div class="row"><span class="key"><img class="e" src="img/e/A119.webp" alt=""> Создать</span></div><div class="row"><span class="key"><img class="e" src="img/e/A113.webp" alt=""> Время</span><span class="key"><img class="e" src="img/e/A186.webp" alt=""> Текст</span></div><div class="row"><span class="key"><img class="e" src="img/e/A32.webp" alt=""> Повтор</span><span class="key"><img class="e" src="img/e/A79.webp" alt=""> Категория</span></div></div><div class="msg"><div class="bubble">29.12.2026 12:00 (вт). место на кладбище планов на всякий случай забронировал. <img class="e m" src="img/e/C11.webp" alt=""></div></div></div></div></div>
 <table><thead><tr><th>Ты пишешь</th><th>Напомнит</th><th>Когда</th><th>Повтор</th></tr></thead><tbody><tr><td>через полчаса выключить духовку</td><td>выключить духовку</td><td>через 30 минут</td><td>один раз</td></tr><tr><td>во вторник в 18:00 забрать посылку</td><td>забрать посылку</td><td>29.12.2026 18:00 (вт)</td><td>один раз</td></tr><tr><td>каждый день в 8 пить воду</td><td>пить воду</td><td>30.12.2026 08:00 (ср)</td><td>каждый день</td></tr><tr><td>по будням в 9:30 планёрка</td><td>планёрка</td><td>30.12.2026 09:30 (ср)</td><td>по дням: Пн, Вт, Ср, Чт, Пт</td></tr><tr><td>25 мая поздравить маму</td><td>поздравить маму</td><td>25.05.2027 09:00 (вт)</td><td>один раз</td></tr></tbody></table></div></section>
 <section class="says"><div class="wrap"><h2>Что он говорит, когда ты…</h2>
 <dl><div><dt>откладываешь на 10 минут</dt><dd>10 минут на аппарате ИВЛ. потом отключаем.</dd></div><div><dt>откладываешь на час</dt><dd>час. дело в коме, состояние стабильно хуёвое.</dd></div>
@@ -85,17 +87,17 @@ table,tbody,tr,td{display:block}thead{position:absolute;clip-path:inset(50%);wid
 <dt>Даёт передумать</dt><dd>Время, текст, повтор и категорию готового напоминания можно поменять. Один повтор можно пропустить, не удаляя остальные.</dd>
 <dt>Находит старое</dt><dd>Есть поиск, категории, история и выгрузка в файл.</dd>
 <dt>Умеет забывать</dt><dd>Все свои данные можно удалить из бота самому, в настройках.</dd></dl></div>
-<div class="panel"><div class="chat" role="group" aria-label="Список напоминаний"><div class="msg"><div class="bubble">📋 Активные (3):
+<div class="panel"><div class="chat" role="group" aria-label="Список напоминаний"><div class="msg"><div class="bubble"><img class="e" src="img/e/A174.webp" alt=""> Активные (3):
 
-🕐 <b>30.12.2026 08:00 (ср)</b> 🔁 [Здоровье]
+<img class="e" src="img/e/A113.webp" alt=""> <b>30.12.2026 08:00 (ср)</b> <img class="e" src="img/e/A32.webp" alt=""> [Здоровье]
 пить воду
 
-🕐 <b>30.12.2026 09:00 (ср)</b> 🔁 [Работа]
+<img class="e" src="img/e/A113.webp" alt=""> <b>30.12.2026 09:00 (ср)</b> <img class="e" src="img/e/A32.webp" alt=""> [Работа]
 планёрка
 
-🕐 <b>30.12.2026 11:00 (ср)</b> [Личное]
-оплатить интернет</div><div class="row"><span class="key">✏️ пить воду</span></div><div class="row"><span class="key">✏️ планёрка</span></div><div class="row"><span class="key">✏️ оплатить интернет</span></div><div class="row"><span class="key">✅ История</span></div><div class="row"><span class="key">🏷 Фильтр по категории</span></div><div class="row"><span class="key">🔍 Поиск</span><span class="key">📤 Экспорт</span></div><div class="row"><span class="key">◀️ Меню</span></div></div></div></div></div>
-<div class="wrap"><p class="note">Ответы на экранах настоящие, дела выдуманы. Перед каждым обновлением 443 автопроверки проходят путь человека в боте, а копия базы раз в сутки уходит с сервера в отдельное место.</p></div></section>
+<img class="e" src="img/e/A113.webp" alt=""> <b>30.12.2026 11:00 (ср)</b> [Личное]
+оплатить интернет</div><div class="row"><span class="key"><img class="e" src="img/e/A95.webp" alt=""> пить воду</span></div><div class="row"><span class="key"><img class="e" src="img/e/A95.webp" alt=""> планёрка</span></div><div class="row"><span class="key"><img class="e" src="img/e/A95.webp" alt=""> оплатить интернет</span></div><div class="row"><span class="key"><img class="e" src="img/e/A119.webp" alt=""> История</span></div><div class="row"><span class="key"><img class="e" src="img/e/A79.webp" alt=""> Фильтр по категории</span></div><div class="row"><span class="key"><img class="e" src="img/e/A44.webp" alt=""> Поиск</span><span class="key"><img class="e" src="img/e/A74.webp" alt=""> Экспорт</span></div><div class="row"><span class="key"><img class="e" src="img/e/A28.webp" alt=""> Меню</span></div></div></div></div></div>
+<div class="wrap"><p class="note">Ответы на экранах настоящие, дела выдуманы. Перед каждым обновлением 467 автопроверок проходят путь человека в боте, а копия базы раз в сутки уходит с сервера в отдельное место.</p></div></section>
 <section class="sub"><div class="wrap two"><div><h2>Пять дел бесплатно</h2><p>Больше пяти активных напоминаний открывает подписка: с ней их может быть 50. Повторяющееся считается за одно.</p></div>
 <div><h3>Подписка — за донат автору</h3><p>Напиши в личку <a href="https://t.me/siderisSA">@siderisSA</a>, договоримся о донате, и я включу подписку вручную. Автоматической оплаты в боте нет, карту он не спросит.</p></div></div></section>
 </main>
